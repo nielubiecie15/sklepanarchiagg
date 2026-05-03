@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <title>SKLEP anarhia.gg</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav>
+  <a href="#">Produkty</a>
+  <a href="#">Kontakt</a>
+
+  <a href="#" onclick="showCart()">
+    🛒 Koszyk (<span id="cart-count">0</span>)
+  </a>
+</nav>
+
+<div class="container">
+
+  <div class="product">
+    <img src="pakiet bogacza.jpg" alt="">
+    <h3>Pakiet bogacza</h3>
+    <p class="price">99 zł</p>
+    <button onclick="buy('Pakiet bogacza', 99)">Dodaj do koszyka</button>
+  </div>
+
+  <div class="product">
+    <img src="ana klucze.jpg" alt="">
+    <h3>2 anarchiczne klucze</h3>
+    <p class="price">10 zł</p>
+    <button onclick="buy('2 anarchiczne klucze', 10)">Dodaj do koszyka</button>
+  </div>
+
+  <div class="product">
+    <img src="klucze epickie.jpg" alt="">
+    <h3>10 epickich kluczy</h3>
+    <p class="price">10 zł</p>
+    <button onclick="buy('10 epickich kluczy', 10)">Dodaj do koszyka</button>
+  </div>
+
+  <div class="product">
+    <img src="zmianki.jpg" alt="">
+    <h3>100 zmianek</h3>
+    <p class="price">25 zł</p>
+    <button onclick="buy('100 zmianek', 25)">Dodaj do koszyka</button>
+  </div>
+
+</div>
+
+<footer>
+  Sklep © 2026
+</footer>
+
+<!-- KOSZYK -->
+<div id="cart" class="cart">
+  <h2>🛒 Koszyk</h2>
+
+  <div id="cart-items"></div>
+
+  <hr>
+
+  <p><b>Razem:</b> <span id="cart-total">0</span> zł</p>
+
+  <button onclick="clearCart()">Wyczyść koszyk</button>
+  <button onclick="closeCart()">Zamknij</button>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
